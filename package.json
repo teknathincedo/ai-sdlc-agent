@@ -1,0 +1,30 @@
+{
+  "name": "ai-sdlc-agent",
+  "version": "2.0.0",
+  "description": "AI Agent that automates a mini SDLC workflow using MCP servers for Jira, GitHub, and local dev",
+  "main": "api/server.js",
+  "scripts": {
+    "start": "node api/cli.js",
+    "server": "node api/server.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "jira-server": "node backend/mcp-servers/jira-mcp-server.js",
+    "github-server": "node backend/mcp-servers/github-mcp-server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@octokit/rest": "^21.0.0",
+    "axios": "^1.7.0",
+    "chalk": "^4.1.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^4.18.0",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1",
+    "simple-git": "^3.22.0",
+    "uuid": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
